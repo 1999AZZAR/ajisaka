@@ -6,6 +6,7 @@ import { BackButton } from './BackButton'
 import SuccessParticles from './SuccessParticles'
 import { useTranslation } from 'react-i18next'
 import { playClick, playTypeSuccess, playTypeError } from '../../engine/audio'
+import { PHASE2_QUESTIONS as QUESTIONS } from '../../data/phase2'
 
 const KEYBOARD = [
   { id: 'ha', label: 'ha', char: 'ꦲ' },
@@ -37,27 +38,6 @@ const KEYBOARD = [
   { id: 'cecak', label: '+ng', char: 'ꦁ' },
   { id: 'layar', label: '+r', char: 'ꦂ' },
   { id: 'pangkon', label: 'mati', char: '꧀' }
-]
-
-const QUESTIONS = [
-  // Menu 1: Dasar
-  { word: 'bata', target: 'ꦧꦠ', menuKey: 'practice.base' },
-  { word: 'mata', target: 'ꦩꦠ', menuKey: 'practice.base' },
-  { word: 'saka', target: 'ꦱꦏ', menuKey: 'practice.base' },
-  { word: 'cara', target: 'ꦕꦫ', menuKey: 'practice.base' },
-  { word: 'naga', target: 'ꦤꦒ', menuKey: 'practice.base' },
-  // Menu 2: Sandangan
-  { word: 'buku', target: 'ꦧꦸꦏꦸ', menuKey: 'practice.sandangan' },
-  { word: 'pari', target: 'ꦥꦫꦶ', menuKey: 'practice.sandangan' },
-  { word: 'soto', target: 'ꦱꦺꦴꦠꦺꦴ', menuKey: 'practice.sandangan' },
-  { word: 'lali', target: 'ꦭꦭꦶ', menuKey: 'practice.sandangan' },
-  { word: 'sepi', target: 'ꦱꦼꦥꦶ', menuKey: 'practice.sandangan' },
-  // Menu 3: Pasangan
-  { word: 'sabtu', target: 'ꦱꦧ꧀ꦠꦸ', menuKey: 'practice.pasangan' },
-  { word: 'mandi', target: 'ꦩꦤ꧀ꦢꦶ', menuKey: 'practice.pasangan' },
-  { word: 'bantu', target: 'ꦧꦤ꧀ꦠꦸ', menuKey: 'practice.pasangan' },
-  { word: 'pintu', target: 'ꦥꦶꦤ꧀ꦠꦸ', menuKey: 'practice.pasangan' },
-  { word: 'waktu', target: 'ꦮꦏ꧀ꦠꦸ', menuKey: 'practice.pasangan' }
 ]
 
 export default function Phase2() {
